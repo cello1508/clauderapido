@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude Code Fast - Turbocharge your CLI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1199614378426776');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1199614378426776&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body>
+    <div class="bg-glow"></div>
+    <div class="container">
+        <header>
+            <div class="badge">Speed Up Your Workflow</div>
+            <h1>Seu <span>Claude Code</span> está lento?</h1>
+            <p>Deixe sua CLI <strong>10x mais rápida</strong> com um único comando. Preencha e libere o script secreto para o seu sistema instantaneamente.</p>
+        </header>
+        
+        <main>
+            <form id="capture-form" class="glass-panel">
+                <div class="input-group">
+                    <input type="email" id="email" name="email" placeholder="Seu melhor email" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="Seu WhatsApp (com DDD)">
+                </div>
+                
+                <div class="os-selection">
+                    <p>Qual seu sistema operacional?</p>
+                    <div class="radio-group">
+                        <input type="radio" id="mac" name="os" value="mac" checked>
+                        <label for="mac">
+                            <span class="icon">🍎</span> Mac
+                        </label>
+                        
+                        <input type="radio" id="windows" name="os" value="windows">
+                        <label for="windows">
+                            <span class="icon">🪟</span> Win/Linux
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit" id="submit-button">
+                    <span class="btn-text">Acelerar Minha CLI Agora</span>
+                </button>
+            </form>
+
+            <div id="result" class="hidden glass-panel success-panel">
+                <div class="success-icon">✨</div>
+                <h2>Script Liberado!</h2>
+                <p class="sub-text">Copie o comando e cole direto no seu terminal em um SO compatível.</p>
+                
+                <div class="command-box">
+                    <pre><code id="command-output"></code></pre>
+                    <button id="copy-button" class="copy-btn" title="Copiar comando">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <p id="error-message" class="hidden error-toast"></p>
+        </main>
+        
+        <footer>
+            <p>Otimização CLI para usuários exigentes. Não afiliado à Anthropic.</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
